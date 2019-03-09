@@ -1,6 +1,6 @@
 # Automatic Disclaimer Footers
 
-*Since*: **0.1.5**
+*Since*: **0.1.5**, core feature
 
 |Property|Default Value|
 |---|---|
